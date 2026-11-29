@@ -142,7 +142,7 @@ html {
     font-size: 18px;
     font-family: sans-serif;
     color: white;
-    text-align: center;
+    grid-row:5;
 }
 /* used Claude to get my images to shrink when page shrinks */
 .card img { 
