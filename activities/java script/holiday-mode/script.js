@@ -22,6 +22,9 @@ function HanukkahMenu(){
         document.getElementById("button").textContent="menu";
         document.getElementById("site-footer").style.backgroundColor="lightblue";
         document.body.style.backgroundImage="linear-gradient(blue,white,blue)";
+        document.getElementById("button").style.backgroundColor="yellow";
+        document.getElementById("menu-box").style.backgroundColor="lightblue";
+        document.getElementById("menu-box").style.borderColor=" #e1e9f6";
         lofiMusic.pause();
         hanukkahMusic.play();
         
@@ -30,9 +33,13 @@ function HanukkahMenu(){
         hanukkahMusic.pause();
         lofiMusic.play();
         document.getElementById("site-header").style.backgroundColor="";
-        document.getElementById("header-text").textContent="Welcome";
+        document.getElementById("header-text").textContent="Sunny Side Bakery";
         document.getElementById("welcome-heading").textContent="Welcome to Sunny Side Bakery!";
         document.getElementById("button").textContent="Hannukkah menu";
+        document.body.style.backgroundImage ="linear-gradient(white,white,white)";
         document.getElementById("site-footer").style.backgroundColor="lightgrey";
+        document.getElementById("button").style.backgroundColor="white";
+        document.getElementById("menu-box").style.backgroundColor="white";
+        document.getElementById("menu-box").style.borderColor=" #679ff8";
     }
 }

@@ -12,6 +12,6 @@ function story() {
     var verb3 = document.getElementById("thirdVerb").value;
     var adjective = document.getElementById("yourAdjective").value;
     var verb4 = document.getElementById("fourthVerb").value;
-    var fullStory=("one day a " +  name + " saw a " +yourAdjective+ " " + animal + " " + verb + "ing out of the " + place + " " + name + " was worried about the " + animal + " and tried to " + verb3 + "  after it " +adjective+ ", " + name + " " + verb + " found the " +animal );
+    var fullStory=("one day a " +  name + " saw a " +yourAdjective+ " " + animal + " " + verb + "ing out of the " + place + ". " + name + " was worried about the " + animal + " and tried to " + verb3 + "  after it " +adjective+ ", " + name + " " + verb + " found the " +animal );
     document.getElementById("storyOutput").textContent = fullStory;
 }
