@@ -17,13 +17,13 @@ function getResults() {
 	let dungeonsanddragons = document.getElementById('d&D');
 	if(dungeonsanddragons.checked) {
 		console.log("The user chose D&D");
-		videogamer=videogamer+3
+		videogamer=videogamer+3;
 	}
 
 	let musical = document.getElementById('musical');
 	if(musical.checked) {
 		console.log("The user chose musical theater");
-		musicartist=musicartist+3
+		musicartist=musicartist+3;
 	}
 
 	let drumline = document.getElementById('drumline');
@@ -54,6 +54,56 @@ function getResults() {
 	let pc = document.getElementById("pc");
 	if(pc.checked) {
 		console.log("the user chose a pc");
-		
+		videogamer=videogamer+3;
 	}
+
+	let Komododragon = document.getElementById('Komododragon');
+	if(Komododragon.checked) { // if filled in
+		console.log("The user chose Komododragoon");
+		mcmastercarr=mcmastercarr+3;
+	}
+
+	let Okapi = document.getElementById('Okapi');
+	if(Okapi.checked) {
+		console.log("The user chose Okapi");
+		videogamer=videogamer+3;
+	}
+
+	let Whaleshark = document.getElementById('Whaleshark');
+	if(Whaleshark.checked) {
+		console.log("The user chose whaleshark");
+		engineer=engineer+2;
+	}
+
+	let Dolphin = document.getElementById('Dolphin');
+	if(Dolphin.checked) { // if filled in
+		console.log("The user chose Dolphin");
+		drummer=drummer+3;
+		musicartist=musicartist+3;
+	}
+
+	let seven = document.getElementById('seven');
+	if(seven.checked) {
+		console.log("The user chose seven");
+		engineer=engineer+3;
+		mcmastercarr=mcmastercarr+3;
+	}
+
+	let eight = document.getElementById('eight');
+	if(eight.checked) {
+		console.log("The user chose eight");
+		drummer=musicartist+3;
+	}
+
+	let four = document.getElementById('four');
+	if(four.checked) {
+		console.log("The user chose eight");
+		musicartist=musicartist+3;
+	}	
+
+	let one = document.getElementById('one');
+	if(one.checked) {
+		console.log("The user chose one");
+		videogamer=videogamer+3;
+	}	
 }
