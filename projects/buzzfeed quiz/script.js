@@ -106,4 +106,8 @@ function getResults() {
 		console.log("The user chose one");
 		videogamer=videogamer+3;
 	}	
+
+	if (robotics>videogamer>drummer>musicartist>mcmastercarr) {
+		getResults()=robotics;
+	}
 }
