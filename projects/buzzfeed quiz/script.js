@@ -3,8 +3,9 @@ let engineer=0;
 let videogamer=0;
 let drummer=0;
 let musicartist=0;
-
-
+let jobdescription="";
+let jobimage="";
+let job="";
 
 function getResults() {
 	let robotics = document.getElementById('robotics');
@@ -14,14 +15,14 @@ function getResults() {
 		engineer=engineer+3;
 	}
 
-	let dungeonsanddragons = document.getElementById('d&D');
-	if(dungeonsanddragons.checked) {
+	let dnd = document.getElementById('dnd');
+	if(dnd.checked) {
 		console.log("The user chose D&D");
 		videogamer=videogamer+3;
 	}
 
-	let musical = document.getElementById('musical');
-	if(musical.checked) {
+	let musicaltheater = document.getElementById('musicaltheater');
+	if(musicaltheater.checked) {
 		console.log("The user chose musical theater");
 		musicartist=musicartist+3;
 	}
@@ -33,13 +34,13 @@ function getResults() {
 	}
 
 	let mancave = document.getElementById('mancave');
-	if(robotics.checked) { // if filled in
+	if(mancave.checked) { // if filled in
 		console.log("The user chose mancave");
 		drummer=drummer+2;
 	}
 
 	let studio = document.getElementById('studio');
-	if(dungeonsanddragons.checked) {
+	if(studio.checked) {
 		console.log("The user chose studio");
 		musicartist=musicartist+2;
 	}
@@ -92,7 +93,7 @@ function getResults() {
 	let eight = document.getElementById('eight');
 	if(eight.checked) {
 		console.log("The user chose eight");
-		drummer=musicartist+3;
+		drummer=drummer+3;
 	}
 
 	let four = document.getElementById('four');
@@ -106,8 +107,52 @@ function getResults() {
 		console.log("The user chose one");
 		videogamer=videogamer+3;
 	}	
+	console.log(engineer);
+	console.log(videogamer);
+	console.log(musicartist);
+	console.log(mcmastercarr);
+	console.log(drummer);
+	if (engineer>videogamer && engineer>drummer && engineer>musicartist && engineer>mcmastercarr) {
+		jobdescription="you are an engineer your xxx";
+		jobimage="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.t2aH3Cb86FLcsJe4REonWwHaEx%3Fpid%3DApi&f=1&ipt=afdfcd6fe9c1fbd8c603a029caf9ebd1e48c9c3d6522e72af3aba09cd42dac41&ipo=images";
+		job="engineer";
+		document.getElementById("job").textContent=job;
+		document.getElementById("jobimage").src=jobimage;
+		document.getElementById("jobdescription").textContent=jobdescription;
+	}
+	if (mcmastercarr>engineer && mcmastercarr>videogamer && mcmastercarr>drummer && mcmastercarr>musicartist) {
+		jobdescription="you are a mcmastercarr worker, your xxx";
+		jobimage="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F0740%2F3349%2F6238%2Ffiles%2FChatGPT_Image_16_mar_2026_15_19_10.png%3Fv%3D1773695999&f=1&nofb=1&ipt=ff3bd01783c8a82fb7b479420c7570dbe3b7ee2cbcb3878172833173f7297c95&ipo=images";
+		job="mcmastercarr worker";
+		document.getElementById("job").textContent=job;
+		document.getElementById("jobimage").src=jobimage;
+		document.getElementById("jobdescription").textContent=jobdescription;
+	}
 
-	if (robotics>videogamer>drummer>musicartist>mcmastercarr) {
-		getResults()=robotics;
+	if (videogamer>engineer && videogamer>mcmastercarr && videogamer>drummer && videogamer>musicartist) {
+		jobdescription="you are a professional videogamer, your xxx";
+		jobimage="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse2.mm.bing.net%2Fth%2Fid%2FOIP.66LmOh9iZBaocFq1ItQ1WgHaE7%3Fr%3D0%26pid%3DApi&f=1&ipt=551dcf755beb74588bc22edd921bbdd27b82003aed064482329244cf251eb373&ipo=images";
+		job="videogamer";
+		document.getElementById("job").textContent=job;
+		document.getElementById("jobimage").src=jobimage;
+		document.getElementById("jobdescription").textContent=jobdescription;
+	}
+
+	if (drummer>engineer && drummer>mcmastercarr && drummer>videogamer && drummer>musicartist) {
+		jobdescription="you are a professional drummer, your xxx";
+		jobimage="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.-J9CMDffY8byDh1LC_w8SAHaE8%3Fr%3D0%26pid%3DApi&f=1&ipt=d5452182e2f80739036637af1378ba8f824ae9558268e47fc7643ed3675ef2d3&ipo=images";
+		job="drummer";
+		document.getElementById("job").textContent=job;
+		document.getElementById("jobimage").src=jobimage;
+		document.getElementById("jobdescription").textContent=jobdescription;
+	}
+
+	if (musicartist>engineer && musicartist>mcmastercarr && musicartist>videogamer && musicartist>drummer) {
+		jobdescription="you are a music artist, your xxx";
+		jobimage="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.-J9CMDffY8byDh1LC_w8SAHaE8%3Fr%3D0%26pid%3DApi&f=1&ipt=d5452182e2f80739036637af1378ba8f824ae9558268e47fc7643ed3675ef2d3&ipo=images";
+		job="music artist";
+		document.getElementById("job").textContent=job;
+		document.getElementById("jobimage").src=jobimage;
+		document.getElementById("jobdescription").textContent=jobdescription;
 	}
 }
