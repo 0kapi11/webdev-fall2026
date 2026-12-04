@@ -1,0 +1,15 @@
+/* adds in the css grid */
+.question{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:8px;
+}
+/* css grid */
+.question p{
+    grid-column:1 / -1;
+}
+/* sets color */
+body{
+    background-color:grey;
+    color:orange;
+}
