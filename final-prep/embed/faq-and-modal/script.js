@@ -3,15 +3,26 @@
 // TODO 7: Select the modal, the open button, and the close button.
 //         Then make the open button call showModal().
 //         Follow Step 2.4 in the guide.
-
+function openModal() {
+    document.getElementById('video-modal').showModal();
+}
 
 
 // TODO 8: Make the close button call close().
 //         Follow Step 2.5 in the guide.
-
+function closeModal() {
+    document.getElementById('video-modal').close();
+}
 
 
 /* ---- LEVEL 3: STOP THE VIDEO WHEN THE MODAL CLOSES ---- */
+
+<dialog id="video-modal" onclose="stopVideo()">
+
+function stopVideo(){
+    const video=document.getElementById('video');
+    video.src=video.src;
+}
 
 // TODO 9: When the modal closes, reset the iframe's src.
 //         Follow Step 3.3 in the guide.
