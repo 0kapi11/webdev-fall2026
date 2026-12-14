@@ -17,8 +17,6 @@ function closeModal() {
 
 /* ---- LEVEL 3: STOP THE VIDEO WHEN THE MODAL CLOSES ---- */
 
-<dialog id="video-modal" onclose="stopVideo()">
-
 function stopVideo(){
     const video=document.getElementById('video');
     video.src=video.src;

@@ -49,7 +49,7 @@
                  onclick="openModal()".
                  Follow Step 2.1 in the lab. -->
             <button class="btn" id="open-modal" onclick="openModal()">watch our video</button>
-            <dialog id="video-modal">
+            <dialog id="video-modal" onclose="stopVideo()">
                 <button class="close-btn" id="close-modal" aria-label="Close"
             onclick="closeModal()">&times;</button>
             <iframe id="video" src="https://www.youtube.com/embed/HWVfGTSiooU?si=FDnjjSDQoaQbKp9D&amp;controls=0" title="electroboom" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
